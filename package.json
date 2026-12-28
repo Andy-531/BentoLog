@@ -1,0 +1,10 @@
+{
+  "name": "bentolog",
+  "version": "1.0.0",
+  "private": true,
+  "description": "台鐵便當物價追蹤",
+  "type": "commonjs",
+  "scripts": { "start": "node server.js", "test": "node --test" },
+  "engines": { "node": ">=24.0.0" },
+  "dependencies": { "express": "^5.1.0" }
+}

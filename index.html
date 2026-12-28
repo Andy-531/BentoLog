@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BentoLog｜台鐵便當物價追蹤</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="shell nav"><div class="brand"><span class="mark">飯</span><strong>BentoLog</strong></div><a href="https://www.railway.gov.tw/tra-tip-web/tip/tip004/tip421/dishes/1465" target="_blank" rel="noopener noreferrer">臺鐵官方商品資料 ↗</a></div></header>
+<main class="shell">
+<section class="intro"><div><p class="eyebrow">台鐵便當物價追蹤</p><h1>今天的便當，多少錢？</h1><p>記錄每一次價格觀察，找出日常餐費的變化。</p></div><div class="reference"><span>官網價格 · 2026/12/28</span><strong>NT$ 100</strong><span>臺中經典排骨便當</span></div></section>
+<div class="layout">
+<section class="panel form-panel"><h2>新增價格紀錄</h2>
+<form id="price-form">
+<label for="date">觀察日期</label><input id="date" type="date" required>
+<label for="name">商品名稱</label><input id="name" type="text" maxlength="80" placeholder="例：臺中經典排骨便當" required value="臺中經典排骨便當">
+<label for="price">商品價格（新臺幣）</label><div class="money"><span>NT$</span><input id="price" type="number" min="1" max="100000" step="1" placeholder="100" required></div>
+<label class="check"><input type="checkbox" id="demo"> 這是測試資料（非真實售價）</label>
+<button type="submit" class="primary">＋ 新增紀錄</button>
+<p id="form-message" role="status" aria-live="polite"></p>
+</form>
+<div class="tip"><strong>記錄小提醒</strong><p>比較同一地區、同一商品的價格才有意義。測試資料會與真實紀錄分開顯示。</p></div>
+</section>
+<section class="results">
+<div class="stats"><div><span>顯示筆數</span><strong id="count">—</strong></div><div><span>最低價格</span><strong id="min">—</strong></div><div><span>最高價格</span><strong id="max">—</strong></div></div>
+<section class="panel history"><div class="history-head"><div><h2>歷史價格紀錄</h2><p>依觀察日期由新到舊排列</p></div><div class="tabs"><button type="button" data-demo="0" class="active" aria-pressed="true">真實紀錄</button><button type="button" data-demo="1" aria-pressed="false">測試資料</button></div></div>
+<label class="sr-only" for="search">搜尋商品</label><div class="search"><span aria-hidden="true">⌕</span><input id="search" placeholder="搜尋商品名稱，例如排骨" autocomplete="off"><button id="clear" type="button">清除</button></div>
+<p id="list-message" role="status"></p>
+<div class="table-wrap"><table><thead><tr><th>日期</th><th>商品名稱</th><th>價格</th><th>操作</th></tr></thead><tbody id="rows"></tbody></table></div>
+<p class="footnote">最低與最高價格僅統計目前篩選結果，並不代表官方 CPI。</p>
+</section></section></div>
+</main><footer class="shell">資料來源：<a href="https://www.railway.gov.tw/tra-tip-web/tip/tip004/tip421/dishes/1465" target="_blank" rel="noopener noreferrer">國營臺灣鐵路股份有限公司</a>。其他紀錄由使用者自行輸入。</footer>
+<script src="app.js"></script></body></html>
